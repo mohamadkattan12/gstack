@@ -134,3 +134,14 @@ bun run skill:check      # health dashboard for all skills
 - Safety skills (careful, freeze, guard) use inline advisory prose — always confirm before destructive operations.
 - State paths resolve via `bin/gstack-paths` (sourced via `eval "$(...)"`). Honors `GSTACK_HOME`, `CLAUDE_PLUGIN_DATA`, `CLAUDE_PLANS_DIR`.
 - The `claude` CLI binary resolves via `browse/src/claude-bin.ts` (`Bun.which()` + `GSTACK_CLAUDE_BIN` override). Set `GSTACK_CLAUDE_BIN=wsl` plus `GSTACK_CLAUDE_BIN_ARGS='["claude"]'` to run Claude through WSL on Windows.
+
+
+<!-- claude-memory-migration:start -->
+# Project Memory (migrated from Claude Code 2026-07-23)
+
+Detailed memory notes live in `.kimi-code/memory/` — read the relevant file when its topic comes up.
+
+# Memory index
+
+- [gbrain PGLite/MCP conflict](gbrain-pglite-mcp-conflict.md) — PGLite can't index code while the always-on MCP server holds the DB; need Supabase or stop-serve.
+<!-- claude-memory-migration:end -->
