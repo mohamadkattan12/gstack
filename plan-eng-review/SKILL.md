@@ -1,5 +1,5 @@
 ---
-name: plan-eng-review
+name: gstack-plan-eng-review
 preamble-tier: 3
 interactive: true
 version: 1.0.0

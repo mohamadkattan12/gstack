@@ -1,5 +1,5 @@
 ---
-name: diagram
+name: gstack-diagram
 version: 1.0.0
 description: "Turn an English description (or mermaid source) into a diagram triplet: the source, an editable .excalidraw file you can open (gstack)"
 allowed-tools:
